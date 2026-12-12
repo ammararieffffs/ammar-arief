@@ -1,0 +1,168 @@
+{
+  "site": {
+    "name": "Ammar Arief",
+    "headerLine": "Front-end developer & creative",
+    "location": "Selangor, Malaysia",
+    "description": "Ammar Arief, front-end developer in Selangor, Malaysia. Websites with motion, layered imagery and scroll-driven storytelling."
+  },
+  "hero": {
+    "nameLine1": "Ammar",
+    "nameLine2": "Arief",
+    "roles": ["Front-end developer /", "Creative developer /", "Interactive design"],
+    "tagline": ["Ideas into", "interactive", "experiences"],
+    "stack": ["Web development", "Motion · GSAP", "Responsive UI", "Three.js · exploring"],
+    "images": {
+      "portrait": { "src": "", "alt": "Ammar Arief", "label": "IMG 01 · Portrait" },
+      "detail": { "src": "", "alt": "", "label": "IMG 02 · SRV250 detail, low light" },
+      "streak": { "src": "", "alt": "", "label": "IMG 03 · Night ride, light trails" },
+      "texture": { "src": "", "alt": "", "label": "IMG 04 · Texture" }
+    }
+  },
+  "intro": {
+    "text": "I'm a front-end developer from Selangor, Malaysia. I build websites with motion, layered imagery and scroll-driven storytelling. My degree is in Computer Forensics, so I like knowing how things work underneath.",
+    "facts": [
+      { "label": "Currently", "value": "Open to front-end roles and freelance projects" },
+      { "label": "Experience", "value": "Web Developer Trainee, Bike Bear Sdn. Bhd." },
+      { "label": "Background", "value": "Bachelor of Computer Forensics" }
+    ]
+  },
+  "marquee": ["HTML & CSS", "JavaScript", "GSAP", "ScrollTrigger", "WordPress", "Shopify", "Lenis"],
+  "projects": [
+    {
+      "slug": "hardline",
+      "name": "Hardline",
+      "subtitle": "A case study of bikes",
+      "kind": "Personal project",
+      "role": "Concept, design & front-end build",
+      "stack": "HTML · CSS · JS · GSAP · ScrollTrigger · Lenis",
+      "year": "",
+      "link": "",
+      "featured": true,
+      "cover": { "src": "", "alt": "HARDLINE opening screen", "label": "HARDLINE screenshot" },
+      "caseStudy": {
+        "enabled": true,
+        "sections": [
+          { "title": "What it is", "body": "A personal site about motorcycle culture, built as an experiment in cinematic web design: oversized type, strong negative space, layered imagery and scroll-driven storytelling." },
+          { "title": "Decisions", "body": "Palette and type, as built. Bebas Neue for display, Manrope for text." },
+          { "title": "Build", "body": "ScrollTrigger scenes, Lenis smoothing and layered image parallax." }
+        ],
+        "palette": ["#E8E1D3", "#20211E", "#263C35", "#A45132"],
+        "gallery": [
+          { "src": "", "alt": "", "label": "Key scroll scene" },
+          { "src": "", "alt": "", "label": "Mobile view" },
+          { "src": "", "alt": "", "label": "Type detail" },
+          { "src": "", "alt": "", "label": "Detail" },
+          { "src": "", "alt": "", "label": "Closing screen" }
+        ]
+      }
+    },
+    {
+      "slug": "wie",
+      "name": "WIE",
+      "subtitle": "Wardatul Imtiyaz Empire",
+      "kind": "Organisation website",
+      "role": "Website and information-system planning",
+      "stack": "",
+      "year": "",
+      "link": "",
+      "featured": true,
+      "cover": { "src": "", "alt": "WIE website", "label": "WIE screenshot" },
+      "caseStudy": { "enabled": false, "sections": [], "palette": [], "gallery": [] }
+    },
+    {
+      "slug": "sriwi",
+      "name": "SRIWI",
+      "subtitle": "Sekolah Rendah Islam Wardatul Imtiyaaz",
+      "kind": "School website",
+      "role": "",
+      "stack": "HTML · CSS · JavaScript",
+      "year": "",
+      "link": "",
+      "featured": true,
+      "cover": { "src": "", "alt": "SRIWI website", "label": "SRIWI screenshot" },
+      "caseStudy": { "enabled": false, "sections": [], "palette": [], "gallery": [] }
+    },
+    {
+      "slug": "bike-bear",
+      "name": "Bike Bear",
+      "subtitle": "Industrial training",
+      "kind": "Industrial training",
+      "role": "Contributed to AVALAND, AIRSCREAM, GutProtein and Shopify pages",
+      "stack": "WordPress · Shopify · GSAP",
+      "year": "",
+      "link": "",
+      "featured": false,
+      "cover": { "src": "", "alt": "", "label": "Bike Bear (only if allowed)" },
+      "caseStudy": { "enabled": false, "sections": [], "palette": [], "gallery": [] }
+    },
+    {
+      "slug": "e-aduan",
+      "name": "E-Aduan",
+      "subtitle": "",
+      "kind": "Academic",
+      "role": "Web-based complaint management system",
+      "stack": "",
+      "year": "",
+      "link": "",
+      "featured": false,
+      "cover": { "src": "", "alt": "", "label": "E-ADUAN screenshot" },
+      "caseStudy": { "enabled": false, "sections": [], "palette": [], "gallery": [] }
+    },
+    {
+      "slug": "ed-system",
+      "name": "ED System",
+      "subtitle": "",
+      "kind": "Academic",
+      "role": "Emergency department records: triage, treatment, queues",
+      "stack": "PHP · MySQL",
+      "year": "",
+      "link": "",
+      "featured": false,
+      "cover": { "src": "", "alt": "", "label": "ED System screenshot" },
+      "caseStudy": { "enabled": false, "sections": [], "palette": [], "gallery": [] }
+    }
+  ],
+  "about": {
+    "lead": "Front-end developer from Selangor, Malaysia. I build websites with motion, layered imagery and scroll-driven storytelling, mostly in HTML, CSS, JavaScript and GSAP.",
+    "portrait": { "src": "", "alt": "Ammar Arief", "label": "Portrait, same shoot" },
+    "background": "I studied Computer Forensics: networking, operating systems, databases and security. It taught me how systems are put together and where they break. Now I build the part people see, and I still care how it works underneath.",
+    "toolkit": [
+      { "tier": "Daily", "items": ["HTML & CSS", "JavaScript", "GSAP", "ScrollTrigger", "Responsive layout"] },
+      { "tier": "Comfortable", "items": ["Lenis", "WordPress", "BeTheme · WPBakery", "Shopify", "Gravity Forms", "Figma · Git"] },
+      { "tier": "Exploring", "items": ["Three.js"] },
+      { "tier": "From coursework", "items": ["PHP · MySQL", "Java · JavaFX", "C++", "Database design"] }
+    ],
+    "outside": {
+      "title": "Outside the editor",
+      "paragraphs": [
+        "A QJMotor SRV250 V-twin that I customised into a bobber myself. Start from something that exists, then change it until it's mine. It's how I work on websites too.",
+        "I also play guitar and write songs, mostly mellow and acoustic."
+      ],
+      "image": { "src": "", "alt": "QJMotor SRV250 bobber", "label": "SRV250, side profile" }
+    }
+  },
+  "experience": [
+    {
+      "title": "Bike Bear Sdn. Bhd.",
+      "subtitle": "Web Developer Trainee · industrial training",
+      "detail": "Layouts, responsive components, custom HTML/CSS/JS, GSAP animation, WordPress (BeTheme, WPBakery), Gravity Forms, Shopify pages, menus, accordions and tabs, troubleshooting, content updates",
+      "dates": "",
+      "chips": ["AVALAND", "AIRSCREAM", "GutProtein", "Shopify pages"]
+    },
+    {
+      "title": "B. Computer Forensics",
+      "subtitle": "",
+      "detail": "Forensics, networking, operating systems, programming, databases, information systems, security, system analysis",
+      "dates": "",
+      "chips": []
+    }
+  ],
+  "contact": {
+    "availability": "Open to front-end roles and freelance work.",
+    "email": "",
+    "links": [
+      { "label": "GitHub", "url": "" },
+      { "label": "LinkedIn", "url": "" }
+    ]
+  }
+}
